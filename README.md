@@ -7,6 +7,11 @@ real lights, reflections, PBR materials and 4x textures. One installer, no extra
 
 Video: [GTA III RTX Remix 0.1.0 - Path Tracing Mod, RTX 5080 4K DLSS](https://www.youtube.com/watch?v=Q1jC7G2vRVs)
 
+<p>
+<img src="docs/screenshots/night-windows.jpg" width="49%"> <img src="docs/screenshots/fires.jpg" width="49%">
+<img src="docs/screenshots/police-car.jpg" width="49%"> <img src="docs/screenshots/explosion.jpg" width="49%">
+</p>
+
 [Русская версия](README.ru.md)
 
 ## Requirements
