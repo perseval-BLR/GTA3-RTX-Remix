@@ -1,0 +1,33 @@
+{
+  "remix": {
+    "name": "NVIDIA RTX Remix runtime 1.6.1 (x86 games)",
+    "url": "https://github.com/NVIDIAGameWorks/rtx-remix/releases/download/remix-1.6.1/rtx-remix-for-x86-games-release-remix-1.6.1.zip",
+    "file": "rtx-remix-for-x86-games-release-remix-1.6.1.zip",
+    "size": 863551854,
+    "sha256": "18237be32a619634051e7f9e971625756557b72aceb38b18659fff7ad726a571"
+  },
+  "asiloader": {
+    "name": "Ultimate ASI Loader 10.1.2 (ThirteenAG, MIT)",
+    "url": "https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/download/v10.1.2/Ultimate-ASI-Loader-NoPDB.zip",
+    "file": "Ultimate-ASI-Loader-NoPDB.zip",
+    "size": 1147810,
+    "sha256": "bdb9563b806f213c4d350a1445808f17c8e5aacfa84fa35603add5404571d425"
+  },
+  "silentpatch": {
+    "name": "SilentPatch for GTA III, build 10.1 (CookiePLMonster, MIT)",
+    "url": "https://github.com/CookiePLMonster/SilentPatch/releases/download/1.1-BUILD34.1-SA/SilentPatchIII.zip",
+    "file": "SilentPatchIII.zip",
+    "size": 117911,
+    "sha256": "6d5ebab21126345a2b33e0aa5737a28eaa7c5822a45fa796690793c668a519f3"
+  },
+  "silentpatch_ddraw": {
+    "name": "SilentPatch DDraw component (CookiePLMonster, MIT)",
+    "url": "https://github.com/CookiePLMonster/SilentPatch/releases/download/1.1-BUILD34.1-SA/SilentPatchDDraw.zip",
+    "file": "SilentPatchDDraw.zip",
+    "size": 63700,
+    "sha256": "e41b3b84dc185789884588af56c9916d223c527fb495e355435e2e8e263f84e0"
+  },
+  "gta3_exe_sha256": {
+    "38CFFE9EC690A2317C1B63E5371D533AC031EA0009CE8711BA079A663D571087": "1.1 (English)"
+  }
+}
