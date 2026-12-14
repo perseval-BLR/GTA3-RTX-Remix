@@ -9,6 +9,10 @@ GTA III (PC, 2002) с трассировкой пути на NVIDIA RTX Remix 1.
 
 Один установщик, ничего дополнительно ставить не нужно.
 
+[![GTA III RTX Remix 0.1.0 - Path Tracing Mod, RTX 5080 4K DLSS](https://img.youtube.com/vi/Q1jC7G2vRVs/maxresdefault.jpg)](https://www.youtube.com/watch?v=Q1jC7G2vRVs)
+
+Видео: [GTA III RTX Remix 0.1.0 - Path Tracing Mod, RTX 5080 4K DLSS](https://www.youtube.com/watch?v=Q1jC7G2vRVs)
+
 [English version](README.md)
 
 ## Что нужно

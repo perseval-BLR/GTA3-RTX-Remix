@@ -3,6 +3,10 @@
 Path-traced GTA III (PC, 2002) on NVIDIA RTX Remix 1.6.1: a real sun, moon and sky, street lamps and car headlights as
 real lights, reflections, PBR materials and 4x textures. One installer, no extra tools.
 
+[![GTA III RTX Remix 0.1.0 - Path Tracing Mod, RTX 5080 4K DLSS](https://img.youtube.com/vi/Q1jC7G2vRVs/maxresdefault.jpg)](https://www.youtube.com/watch?v=Q1jC7G2vRVs)
+
+Video: [GTA III RTX Remix 0.1.0 - Path Tracing Mod, RTX 5080 4K DLSS](https://www.youtube.com/watch?v=Q1jC7G2vRVs)
+
 [Русская версия](README.ru.md)
 
 ## Requirements
