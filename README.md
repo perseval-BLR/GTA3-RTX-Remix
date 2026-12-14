@@ -17,6 +17,8 @@ real lights, reflections, PBR materials and 4x textures. One installer, no extra
 
 Nothing else to install: no Python, no tools.
 
+https://youtu.be/Q1jC7G2vRVs
+
 ## Install
 
 1. Download `GTA3-RTX-Remix-0.1.0.zip` (930 MB) from [Releases](../../releases) and unpack it anywhere (not into the game).
